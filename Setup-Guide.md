@@ -46,3 +46,5 @@ Enables or disables Debug Mode.  Debug mode will turn on additional logging and 
 
 ## Database Location
 The file path to where you wish to have the database stored.  Please enter this as a full path and indicate a file ending in .db.  If the file does not already exist, it will be created.
+
+### Hit SAVE to commit your settings and changes
