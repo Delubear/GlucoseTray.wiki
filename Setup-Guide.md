@@ -17,10 +17,10 @@ DexCom Server - For most US users, select US Share 1. If you experience issues, 
 Nightscout Url - The URL of your Nightscouts instance homepage with no trailing /. i.e. https://mytestaccount.herokupapp.com
 Access Token - If you lockdown access to your Nightscout site/API, you can enter your access key here so the application can reach your data.
 
-## Glucose Unit
+## Glucose Unit:
 Select whether you prefer to view your results in MG/DL or MMOL/L.
 
-## Glucose Thresholds
+## Glucose Thresholds:
 These values control what we consider the limits for our different ranges.
 When set to MG/DL for Glucose Unit, the fields accept whole numbers.
 When set to MMOL/L for Glucose Unit, the fields accept up to one decimal place.
@@ -31,20 +31,25 @@ LOW values are shown in RED when displaying.
 Critically Low values are shown in RED when displaying.
 Values between Warning Low and Warning High are considered within the desired range and are shown in white.
 
-## Polling Rate
+## Polling Rate:
 The number of seconds we wait between querying for a new result.
 
-## Results Stale After
+## Results Stale After:
 The number of minutes we will for a new result before considering the data stale.
 If we cannot contact and datasource server and get a new result, the last result will keep showing.  Once that result is older than our Stale period, it will be displayed with a strikethrough effect.
 
-## Log Level
+## Log Level:
 Controls the amount of logging that will be kept.
 
-## Debug Mode
+## Debug Mode:
 Enables or disables Debug Mode.  Debug mode will turn on additional logging and information.
 
-## Database Location
+## Database Location:
 The file path to where you wish to have the database stored.  Please enter this as a full path and indicate a file ending in .db.  If the file does not already exist, it will be created.
 
-### Hit SAVE to commit your settings and changes
+# Hit SAVE to commit your settings and changes
+
+
+## Setting the application to run automatically when you log on:
+When the application is running, right-click it in your taskbar and select 'Enable run at startup'.
+You can disable it the same way.
