@@ -1,1 +1,1 @@
-Welcome to the GlucoseTray wiki!
+https://github.com/Delubear/GlucoseTray/wiki/Setup-Guide
