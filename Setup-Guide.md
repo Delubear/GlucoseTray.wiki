@@ -31,6 +31,9 @@ LOW values are shown in RED when displaying.
 Critically Low values are shown in RED when displaying.
 Values between Warning Low and Warning High are considered within the desired range and are shown in white.
 
+### Alerts
+Tick the box to get a windows alert when your glucose readings cross the stated threshold. Critically Low Alerts show a message box, while the others show a notification.
+
 ## Polling Rate:
 The number of seconds we wait between querying for a new result.
 
@@ -53,3 +56,5 @@ The file path to where you wish to have the database stored.  Please enter this 
 ## Setting the application to run automatically when you log on:
 When the application is running, right-click it in your taskbar and select 'Enable run at startup'.
 You can disable it the same way.
+
+## Double-Click the taskbar icon to display a windows notification with your current glucose reading.
