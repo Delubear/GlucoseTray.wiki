@@ -50,6 +50,9 @@ Enables or disables Debug Mode.  Debug mode will turn on additional logging and 
 ## Database Location:
 The file path to where you wish to have the database stored.  Please enter this as a full path and indicate a file ending in .db.  If the file does not already exist, it will be created.
 
+## Inverse Server Data Source
+The application assumes data will come from Nightscout/DexCom as MG/DL.  If it is MMOL in your case, or you are not sure but your readings are off by a factor of 18, then check this box to use the proper calculations.
+
 # Hit SAVE to commit your settings and changes
 
 
