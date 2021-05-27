@@ -14,7 +14,7 @@ Username and Password - Enter your DexCom username and password used to log into
 DexCom Server - For most US users, select US Share 1. If you experience issues, try US Share 2. For International users, please select International.
 
 ### Nightscout Specific Settings (only visible when Nightscout datasource is selected):
-Nightscout Url - The URL of your Nightscouts instance homepage with no trailing /. i.e. https://mytestaccount.herokupapp.com
+Nightscout Url - The URL of your Nightscouts instance homepage, i.e. https://mytestaccount.herokupapp.com
 Access Token - If you lockdown access to your Nightscout site/API, you can enter your access key here so the application can reach your data.
 
 ## Glucose Unit:
