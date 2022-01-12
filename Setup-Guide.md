@@ -2,7 +2,7 @@ Welcome to the GlucoseTray wiki!
 
 Defining your settings and what they mean:
 
-![screenshot image](https://github.com/Delubear/GlucoseTray/blob/master/settings-screenshot.png?raw=true)
+![screenshot image](https://github.com/Delubear/GlucoseTray/blob/master/settings-screenshot.png?raw=false)
 
 
 ## Glucose Datasource:
