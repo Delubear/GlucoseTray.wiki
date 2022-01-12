@@ -41,15 +41,6 @@ The number of seconds we wait between querying for a new result.
 The number of minutes we will for a new result before considering the data stale.
 If we cannot contact and datasource server and get a new result, the last result will keep showing.  Once that result is older than our Stale period, it will be displayed with a strikethrough effect.
 
-## Log Level:
-Controls the amount of logging that will be kept.
-
-## Debug Mode:
-Enables or disables Debug Mode.  Debug mode will turn on additional logging and information.
-
-## Database Location:
-The file path to where you wish to have the database stored.  Please enter this as a full path and indicate a file ending in .db.  If the file does not already exist, it will be created.
-
 ## Inverse Server Data Source
 The application assumes data will come from Nightscout/DexCom as MG/DL.  If it is MMOL in your case, or you are not sure but your readings are off by a factor of 18, then check this box to use the proper calculations.
 
